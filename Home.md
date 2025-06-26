@@ -53,7 +53,7 @@
 
 | 팀 소개 | Git 컨벤션 |
 |--------|-------------|
-| [🖍 Team.Pill-Squad]() | [📈 Convention]() |
+| [🖍 Team.Pill-Squad]() | [📈 Convention](https://github.com/Central-MakeUs/Yakssok_Android/wiki/Convention) |
 
 
 <br/>
