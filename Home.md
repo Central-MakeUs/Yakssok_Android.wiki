@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img width="160" alt="symbol" src="https://github.com/user-attachments/assets/79e6a25f-1ba7-4714-aa1b-36d4bcb7e8f3">
+<img width="160" alt="symbol" src="https://github.com/user-attachments/assets/1694c9b9-71fb-4bf2-ba06-e74f0debc013">
 
 <br/>
 <br/>
