@@ -51,11 +51,6 @@
 
 ### 💊 About Yakssok
 
-|<h3>[🖍 Team.Pill-Squad]()</h3>|<h3>[📈 Convention]()</h3>|
-|---|---|---|
-
-## 📌 프로젝트 링크 정리
-
 | 팀 소개 | Git 컨벤션 |
 |--------|-------------|
 | [🖍 Team.Pill-Squad]() | [📈 Convention]() |
